@@ -1,5 +1,5 @@
 /* Cranky Stacks · service worker: rende il gioco installabile e giocabile offline */
-const CACHE = 'cranky-v6';
+const CACHE = 'cranky-v7';
 const FILES = [
   './',
   './index.html',
